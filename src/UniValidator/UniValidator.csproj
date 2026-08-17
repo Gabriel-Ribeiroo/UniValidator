@@ -4,6 +4,17 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+
+	  <PackageId>UniValidator</PackageId>
+	  <Version>1.0.0</Version>
+	  <Authors>Gabriel Ribeiro</Authors>
+	  <Description>A validation lib</Description>
+	  <PackageTags>College Project</PackageTags>
+	  <PackageReadmeFile>README.md</PackageReadmeFile>
+
+	  <ItemGroup>
+		  <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+	  </ItemGroup>
   </PropertyGroup>
 
 </Project>
